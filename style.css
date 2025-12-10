@@ -1,0 +1,361 @@
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+:root{
+--primary-color:#000;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 25px;
+    padding-left: 30px;
+    padding-right: 30px;
+    gap: 200px;
+}
+.nav-name{
+    text-decoration: none;
+    font-family: var(--primary-font);
+    font-size: 24px;
+    letter-spacing: -1px;
+    position: relative;
+    width: 90px;
+    z-index:101;
+    color: var(--primary-color);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    
+}
+.nav-menu{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+
+}
+.nav-menu a{
+    text-decoration: none;
+    letter-spacing: 6px;
+    text-transform: capitalize;
+    color: rgb(197, 201, 200);
+    color: var(--primary-color);
+     font-family: "Spline Sans Mono", monospace;
+  font-optical-sizing: auto;
+    
+}
+.nav-menu a ::before{
+    content: " ";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    
+}
+.nav-contactMe{
+    text-decoration: none;
+    font-size: 24px;
+    letter-spacing: -1px;
+    position: relative;
+    width: 90px;
+    z-index: 101;
+    color: var(--primary-color);
+}
+
+.nav-contact{
+    text-decoration: none;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: var(--primary-color);
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+}
+.container-1{
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between ;
+    align-items: center;
+
+}
+h1{
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 200px;
+    font-weight: 700;
+    position: relative;
+    top: -90px;
+    font-style: normal;
+    letter-spacing: 20px;
+
+
+}
+.img-back-container{
+ width: 1000px;
+ height: 500px;
+ background-color:#efefef;
+ display: flex;
+ 
+ 
+}
+h2{
+     font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 40px;
+    font-weight: 500;
+   padding-top:50px;
+   padding-left:40px ;
+
+}
+.whoAmI-para span{
+position: absolute;
+bottom: 80px;
+left:300px;
+line-height: 27px;
+font-size: 18px;
+font-family: "Spline Sans Mono", monospace;
+font-optical-sizing: auto;
+
+}
+.skills-text{
+    display: flex;
+    flex-direction: column;
+    font-family: "Spline Sans Mono", monospace;
+    font-optical-sizing: auto;
+    position: absolute;
+    top: 700px;
+    left: 520px;
+    gap: 20px;
+}
+.skills-text span{
+    font-size: 20px;
+}
+.container-1 img{
+  position: absolute;
+  top:370px;
+  right: 300px;
+  max-width: 430px;
+  height: auto; 
+}
+
+.im-from{
+    position: relative;
+    right:-500px ;
+    top: -120px;
+    letter-spacing: 20px;
+}
+
+.container-2{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    height: 550px;
+    margin-top:60px ;
+    width: 100%;
+    background-color: #efefef;
+}
+.about-inner-container{
+    display: flex;
+    padding-left: 30px;
+    position: relative;
+    left: 100px;
+    height: 450px;
+    max-width: 700px;
+   
+}
+/* .abour-image img{
+   max-width: 300px;
+  height: auto; 
+  position: relative;
+  left: 200px;
+
+} */
+
+.about-inner-container p{
+    font-size: 18px;
+    font-family: "Spline Sans Mono", monospace;
+    font-optical-sizing: auto;
+     padding-top: 25px;
+     line-height: 1.7;
+      text-align: justify;         
+      text-justify: inter-word;   
+      line-height: 1.6;           
+     width: 700px;                
+     margin: 0 auto; 
+}
+.about-inner-container h3{
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 50px;
+    font-weight: 700;
+    
+}
+.container-3{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    height: 650px;
+
+    width: 100%;
+    /* background-color: #efefef; */
+
+}
+.skill-inner-container{
+    position: relative;
+    right: 100px;
+    height: 520px;
+    max-width: 700px;
+}
+.skill-inner-container p{
+      font-size: 18px;
+    font-family: "Spline Sans Mono", monospace;
+    font-optical-sizing: auto;
+     padding-top: 25px;
+     line-height: 1.7;
+      text-align: justify;         
+      text-justify: inter-word;   
+      line-height: 1.6;           
+     width: 700px;                
+     margin: 0 auto; 
+
+}.skill-inner-container h3{
+    display: flex;
+    justify-content: end;
+    position: relative;
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 50px;
+    font-weight: 700;
+
+}
+.container-4{
+       display: flex;
+    align-items: center;
+    justify-content: start;
+    height: 550px;
+    margin-top:100px ;
+    width: 100%;
+    background-color: #efefef;
+}
+.Service-inner-container{
+    padding-left: 30px;
+    position: relative;
+    left: 100px;
+    height: 450px;
+    max-width: 700px;
+
+}
+.Service-inner-container ul{
+    font-size: 18px;
+    font-family: "Spline Sans Mono", monospace;
+    font-optical-sizing: auto;
+     line-height: 1.7;
+     text-align: justify;         
+     text-justify: inter-word;   
+     line-height: 2.2;           
+     width: 700px;                
+     margin: 0 auto; 
+
+}
+.Service-inner-container h3{
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 50px;
+    font-weight: 700;
+}
+.Service-inner-container h6{
+      font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 25px;
+    font-weight: 500;
+
+}
+.list-align {
+   display: flex;
+   align-items: center;
+   justify-content: start;
+   height: 300px;
+   width: 1000px;
+}
+.container-5{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    height: 500px;
+    width: 100%;
+}
+.form-container{
+    width: 50rem;
+    height: 30rem;
+    margin-left: 110px;
+
+}
+.form-container .forms{
+    padding: 30px;
+}
+.form-container .forms .title{
+    font-family: "Sofia Sans Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 50px;
+    font-weight: 700;
+}
+.forms .input-field{
+    margin-top: 30px;
+    height: 50px;
+    width: 100%;
+}
+.namealign{
+    display: flex;
+    gap:10px;
+}
+.input-field input{
+
+    height: 100%;
+    width: 100%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid;
+    border-top: 2px solid transparent;
+}
+#msg input {
+    margin-top: 25px;
+    height: 100px;
+    width: 100%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid;
+    padding-top: 60px;     
+}
+#footer{
+    width: 100%;
+    background: #9a9898;
+    color: #efefef;
+    padding-left: 100px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    font-size: 13px;
+    line-height: 20px;
+}
+.section-6{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.icon-setup a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #efefef;
+    position: relative;
+    left: 10px;
+}
